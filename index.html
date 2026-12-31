@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#242524">
+  <title>TokyoDash — Fresh Sushi Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span>Open 11:00 – 23:00</span>
+      <a href="tel:+12125550186">+1 (212) 555-0186</a>
+      <a href="mailto:hello@tokyodash.example">hello@tokyodash.example</a>
+    </div>
+  </div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#home" aria-label="TokyoDash home">TOKYO<span>DASH</span><i>.</i></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">About us</a><a href="#how">How it works</a><a href="#menu">Our menu</a>
+        <a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contacts</a>
+      </nav>
+      <div class="socials" aria-label="Quick links">
+        <a href="#menu" aria-label="Browse menu">M</a><a href="#gallery" aria-label="View gallery">◎</a>
+        <a href="#contact" aria-label="Contact us">✉</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow dark-label"><b>✦</b> YOUR SUSHI, YOUR MOMENT</div>
+          <h1>FRESH. FAST.<br>DELICIOUS<span>.</span></h1>
+          <p class="lead">Premium-quality sushi, handcrafted and delivered in 30 minutes.</p>
+          <p class="intro">No frozen fish. No soggy rice. Just fresh ingredients, balanced flavors, and the kind of sushi you’ll want to share. Made to order and delivered right to your door.</p>
+          <div class="actions">
+            <button class="primary" data-order>Order now <span>↗</span></button>
+            <a class="secondary" href="#menu">Explore our menu</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="A platter of assorted sushi">
+          <div class="blue-band"></div>
+          <img class="platter" src="assets/sushi-platter.jpg" alt="Assorted salmon, tuna and avocado sushi on a round platter">
+          <div class="chopsticks" aria-hidden="true"><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+    <section class="story" id="about">
+      <div class="wrap story-grid">
+        <div class="story-left">
+          <div class="eyebrow light-label"><b>✦</b> ABOUT US</div>
+          <h2>MODERN TASTE,<br>TIMELESS CRAFT<span>.</span></h2>
+          <p class="story-lead">We blend tradition with convenience — one roll at a time.</p>
+          <p>At the heart of our kitchen is a deep respect for the craft of sushi. Every piece is prepared with care, from the seasoning of the rice to the final slice of fresh fish. We bring the Japanese dining experience to your doorstep.</p>
+          <img class="story-photo" src="assets/sushi-table.jpg" alt="Sushi arranged on a dark table">
+        </div>
+        <div class="story-right">
+          <p>We make sushi the way it should be — fresh, thoughtful, and delicious. Our chefs choose quality ingredients and prepare every order by hand, so you can enjoy a restaurant experience at home.</p>
+          <img class="chef-photo" src="assets/chef-preparing.jpg" alt="Chef carefully preparing fresh ingredients by hand">
+          <p>Whether you’re ordering lunch at work or dinner for friends, we make it easy to eat well without waiting.</p>
+          <a class="call-link" href="#menu">✆ &nbsp; Ready to place your order? <strong>Explore the menu →</strong></a>
+        </div>
+      </div>
+    </section>
+    <section class="steps" id="how">
+      <div class="wrap">
+        <div class="eyebrow light-label"><b>✦</b> HOW IT WORKS</div>
+        <h2>SUSHI IN THREE STEPS<span>.</span></h2>
+        <div class="step-grid">
+          <article><b>01</b><h3>Choose your favorites</h3><p>Explore our handcrafted rolls, nigiri and sharing platters.</p></article>
+          <article><b>02</b><h3>We prepare them fresh</h3><p>Our chefs make each order with care in our kitchen.</p></article>
+          <article><b>03</b><h3>Enjoy at your door</h3><p>Your sushi is packed and ready for delivery.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="menu-section" id="menu">
+      <div class="wrap">
+        <div class="eyebrow dark-label"><b>✦</b> OUR MENU</div>
+        <h2>THE HOUSE FAVOURITES<span>.</span></h2>
+        <div class="cards">
+          <article class="card"><img src="assets/salmon-roll.jpg" alt="Salmon sushi rolls"><div><h3>Salmon Roll</h3><p>Fresh salmon, avocado and seasoned rice.</p><button data-add="Salmon Roll" data-price="14">Add · $14</button></div></article>
+          <article class="card"><img src="assets/nigiri.jpg" alt="Assorted nigiri"><div><h3>Nigiri Set</h3><p>Classic hand-pressed sushi, six pieces.</p><button data-add="Nigiri Set" data-price="18">Add · $18</button></div></article>
+          <article class="card"><img src="assets/crunch-roll.jpg" alt="Crunchy sushi rolls"><div><h3>Crunch Roll</h3><p>Crispy, savory rolls with a delicate finish.</p><button data-add="Crunch Roll" data-price="16">Add · $16</button></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="gallery wrap" id="gallery">
+      <div class="eyebrow light-label"><b>✦</b> GALLERY</div><h2>FROM OUR KITCHEN<span>.</span></h2>
+      <div class="gallery-grid">
+        <div class="gallery-tile"><img src="assets/sushi-platter.jpg" alt="Sushi platter" loading="lazy"></div>
+        <div class="gallery-tile"><img src="assets/sushi-table.jpg" alt="Sushi table spread" loading="lazy"></div>
+        <div class="gallery-tile"><img src="assets/chef-preparing.jpg" alt="Fresh preparation" loading="lazy"></div>
+      </div>
+    </section>
+    <section class="faq" id="faq"><div class="wrap">
+      <div class="eyebrow light-label"><b>✦</b> FAQ</div><h2>GOOD TO KNOW<span>.</span></h2>
+      <details><summary>How long does delivery take?</summary><p>Our target is 30 minutes. Timing can vary with your location and order volume.</p></details>
+      <details><summary>Can I order for a group?</summary><p>Yes. Choose a selection of rolls and nigiri for sharing, or contact us about a larger order.</p></details>
+      <details><summary>What if I have an allergy?</summary><p>Please contact the kitchen before ordering so we can discuss ingredients and cross-contact.</p></details>
+    </div></section>
+  </main>
+  <footer id="contact"><div class="wrap footer-inner"><a class="logo" href="#home">TOKYO<span>DASH</span><i>.</i></a><p>Open daily · 11:00 – 23:00</p><a href="tel:+12125550186">+1 (212) 555-0186</a><a href="mailto:hello@tokyodash.example">Email us</a><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="order-dialog">
+    <div class="dialog-head"><h2>Your order<span>.</span></h2><button id="close-dialog" aria-label="Close order">×</button></div>
+    <div id="cart"></div>
+    <div id="order-actions"><button class="primary" id="checkout">Review order</button><a href="#menu" id="browse">Browse menu</a></div>
+    <div id="review" hidden></div>
+  </dialog>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
